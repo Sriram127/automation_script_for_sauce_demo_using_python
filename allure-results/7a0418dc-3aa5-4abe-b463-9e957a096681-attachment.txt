@@ -1,0 +1,7 @@
+2026-03-09 14:39:55,973 - YourShopLogger - INFO - Entered text 'standard_user' into ('id', 'user-name')
+2026-03-09 14:39:56,159 - YourShopLogger - INFO - Entered text 'secret_sauce' into ('id', 'password')
+2026-03-09 14:39:56,428 - YourShopLogger - INFO - Clicked on element ('id', 'login-button')
+2026-03-09 14:39:56,561 - YourShopLogger - INFO - Scrolled to element ('xpath', "//div[text()='Sauce Labs Backpack']")
+2026-03-09 14:39:56,741 - YourShopLogger - INFO - Clicked on element ('xpath', "//div[text()='Sauce Labs Backpack']")
+2026-03-09 14:39:56,933 - YourShopLogger - INFO - Clicked on element ('id', 'add-to-cart')
+2026-03-09 14:39:57,049 - YourShopLogger - INFO - Element is visible: Cart Icon

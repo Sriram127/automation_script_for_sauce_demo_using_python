@@ -1,0 +1,16 @@
+2026-03-09 14:35:27,633 - YourShopLogger - INFO - Entered text 'standard_user' into ('id', 'user-name')
+2026-03-09 14:35:27,802 - YourShopLogger - INFO - Entered text 'secret_sauce' into ('id', 'password')
+2026-03-09 14:35:27,969 - YourShopLogger - INFO - Clicked on element ('id', 'login-button')
+2026-03-09 14:35:28,134 - YourShopLogger - INFO - Scrolled to element ('xpath', "//div[text()='Sauce Labs Backpack']")
+2026-03-09 14:35:28,257 - YourShopLogger - INFO - Clicked on element ('xpath', "//div[text()='Sauce Labs Backpack']")
+2026-03-09 14:35:28,351 - YourShopLogger - INFO - Clicked on element ('id', 'add-to-cart')
+2026-03-09 14:35:28,371 - YourShopLogger - INFO - Element is visible: Cart Icon
+2026-03-09 14:35:28,497 - YourShopLogger - INFO - Clicked on element ('class name', 'shopping_cart_link')
+2026-03-09 14:35:28,519 - YourShopLogger - INFO - Scrolled to element ('id', 'continue-shopping')
+2026-03-09 14:35:28,643 - YourShopLogger - INFO - Clicked on element ('id', 'continue-shopping')
+2026-03-09 14:35:28,770 - YourShopLogger - INFO - Scrolled to element ('xpath', "//div[text()='Sauce Labs Bolt T-Shirt']")
+2026-03-09 14:35:28,873 - YourShopLogger - INFO - Clicked on element ('xpath', "//div[text()='Sauce Labs Bolt T-Shirt']")
+2026-03-09 14:35:29,101 - YourShopLogger - INFO - Clicked on element ('id', 'add-to-cart')
+2026-03-09 14:35:29,125 - YourShopLogger - INFO - Element is visible: Cart Icon
+2026-03-09 14:35:29,374 - YourShopLogger - INFO - Clicked on element ('class name', 'shopping_cart_link')
+2026-03-09 14:35:29,539 - YourShopLogger - INFO - Clicked on element ('xpath', "//div[normalize-space()='Sauce Labs Bolt T-Shirt']/parent::a/parent::div/div[@class='item_pricebar']/button")

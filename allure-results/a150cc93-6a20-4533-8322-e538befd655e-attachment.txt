@@ -1,0 +1,3 @@
+2026-03-09 14:36:04,836 - YourShopLogger - INFO - Entered text 'locked_out_user' into ('id', 'user-name')
+2026-03-09 14:36:04,988 - YourShopLogger - INFO - Entered text 'secret_sauce' into ('id', 'password')
+2026-03-09 14:36:05,125 - YourShopLogger - INFO - Clicked on element ('id', 'login-button')
